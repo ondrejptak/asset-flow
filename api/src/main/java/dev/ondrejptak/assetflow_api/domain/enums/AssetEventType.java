@@ -1,0 +1,13 @@
+package dev.ondrejptak.assetflow_api.domain.enums;
+
+public enum AssetEventType {
+	ASSET_CREATED,
+	ASSET_UPDATED,
+	STATUS_CHANGED,
+	LOCATION_CHANGED,
+	ASSIGNED,
+	RETURNED,
+	MAINTENANCE_REQUESTED,
+	MAINTENANCE_STARTED,
+	MAINTENANCE_COMPLETED
+}
