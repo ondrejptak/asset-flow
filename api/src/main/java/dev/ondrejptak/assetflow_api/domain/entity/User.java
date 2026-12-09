@@ -17,6 +17,10 @@ public class User {
 	@Column(name = "id", updatable = false, nullable = false)
 	private UUID id;
 
+	@ManyToOne(fetch = FetchType.LAZY)
+	@JoinColumn(name = "organization_id", nullable = false)
+	private Organization organization;
+
 	@Column(name = "first_name", nullable = false)
 	private String firstName;
 
