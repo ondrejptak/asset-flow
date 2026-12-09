@@ -28,7 +28,7 @@ public class Location {
 	private String name;
 
 	@ManyToOne(fetch = FetchType.LAZY)
-	@JoinColumn(name = "type_id", nullable = false)
+	@JoinColumn(name = "type_id")
 	private LocationType locationType;
 
 	@Version
