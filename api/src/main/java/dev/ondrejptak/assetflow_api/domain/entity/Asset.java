@@ -25,6 +25,10 @@ public class Asset {
 	private Organization organization;
 
 	@ManyToOne(fetch = FetchType.LAZY)
+	@JoinColumn(name = "asset_type_id", nullable = false)
+	private AssetType assetType;
+
+	@ManyToOne(fetch = FetchType.LAZY)
 	@JoinColumn(name = "location_id")
 	private Location location;
 
