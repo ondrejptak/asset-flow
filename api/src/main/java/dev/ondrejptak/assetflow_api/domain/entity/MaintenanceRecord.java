@@ -52,7 +52,7 @@ public class MaintenanceRecord extends Auditable {
 	private MaintenancePriority priority;
 
 	@Setter
-	@Column(name = "cost", nullable = false)
+	@Column(name = "cost")
 	private BigDecimal cost;
 
 	@Setter
@@ -70,7 +70,7 @@ public class MaintenanceRecord extends Auditable {
 
 	@Setter
 	@ManyToOne(fetch = FetchType.LAZY)
-	@JoinColumn(name = "assigned_to", nullable = false)
+	@JoinColumn(name = "assigned_to")
 	private User assignedTo;
 
 	@Version
